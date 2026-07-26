@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usama Saeed — Web Developer</title>
+<meta name="description" content="Portfolio of Usama Saeed, web developer and computer science student exploring AI & ML.">
+<meta name="theme-color" content="#0B1120">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Preloader ===== -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <span class="preloader__mark mono">US<span class="preloader__cursor">_</span></span>
+</div>
+
+<!-- ===== Scroll progress indicator ===== -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ===== Signal trace background (decorative, fixed) ===== -->
+<svg class="bg-grid" aria-hidden="true"></svg>
+
+<!-- ===== Ambient glow orbs (decorative, fixed) ===== -->
+<div class="glow-orb glow-orb--1" aria-hidden="true"></div>
+<div class="glow-orb glow-orb--2" aria-hidden="true"></div>
+<div class="glow-orb glow-orb--3" aria-hidden="true"></div>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__brand">Usama Saeed</a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#about" class="nav__link" data-path="~/about">about</a>
+      <a href="#skills" class="nav__link" data-path="~/skills">skills</a>
+      <a href="#projects" class="nav__link" data-path="~/projects">projects</a>
+      <a href="#contact" class="nav__link" data-path="~/contact">contact</a>
+    </nav>
+
+    <a href="#contact" class="nav__cta">Say hello</a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="heroSection">
+    <div class="hero__spotlight" id="heroSpotlight" aria-hidden="true"></div>
+    <div class="hero__inner">
+
+      <h1 class="hero__title">
+        Building interfaces<br>
+        &amp; systems that <span class="highlight">just work.</span>
+      </h1>
+      <p class="hero__role mono">
+        <span id="roleText">Full-Stack Developer</span><span class="cursor">_</span>
+      </p>
+      <p class="hero__lede">
+        I design and build reliable web products end-to-end — from database schema
+        to pixel-perfect interface — with a focus on clarity, performance, and
+        maintainable code.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View projects</a>
+        <a href="#" class="btn btn--ghost" id="resumeBtn">Download résumé</a>
+      </div>
+    </div>
+
+    <div class="hero__trace" aria-hidden="true">
+      <svg id="signalTrace" viewBox="0 0 800 160" preserveAspectRatio="none">
+        <path id="tracePath" d="M0,80 L800,80" fill="none" stroke="url(#traceGradient)" stroke-width="2"/>
+        <defs>
+          <linearGradient id="traceGradient" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#F2A93B" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#F2A93B" stop-opacity="1"/>
+            <stop offset="100%" stop-color="#F2A93B" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <a href="#about" class="scroll-cue mono" aria-label="Scroll to about section">scroll ↓</a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <p class="section__path mono">about</p>
+
+    <div class="about__grid reveal">
+      <div class="about__avatar">
+        <img src="Images/Me (2).jpeg" alt="Portrait of Usama Saeed">
+      </div>
+
+      <div class="about__content">
+        <h2 class="section__title">A little about me</h2>
+        <p class="about__text">
+                  I am a Web Developer and Computer Science student 
+                  with a passion for creating responsive, modern, 
+                  and user-friendly websites. I enjoy exploring new 
+                  technologies, solving real-world problems, and turning 
+                  ideas into functional digital solutions. I am continuously 
+                  improving my skills through hands-on projects and learning 
+                  new tools to grow as a professional Web Developer.
+
+        </p>
+        <p class="about__text">
+              When I'm not writing code, I'm probably exploring new web technologies,
+              working on personal projects, learning about Artificial Intelligence 
+              and Machine Learning, or finding creative ways to improve my development 
+              skills.
+
+        </p>
+
+        <ul class="about__facts mono">
+          <li><span>location</span><span>Pakistan / UTC+5</span></li>
+          <li><span>focus</span><span>Web Development, AI & ML</span></li>
+          <li><span>currently</span><span>Learning AI, ML & Modern Web Technologies</span></li>
+          <li><span>status</span><span class="status--open">open to work</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+<section class="section section--alt" id="skills">
+  <p class="section__path mono">skills</p>
+  <h2 class="section__title reveal">What I Work With</h2>
+
+  <div class="skills__grid">
+
+    <!-- Web Development -->
+<!-- Web Development -->
+<div class="skill-category reveal">
+  <h3 class="skill-category__title">Web Development</h3>
+  <ul class="skills-list">
+    <li>HTML &amp; Semantic Markup</li>
+    <li>CSS &amp; Responsive Design</li>
+    <li>JavaScript</li>
+    <li>Frontend Development</li>
+  </ul>
+</div>
+
+
+<!-- Programming -->
+<div class="skill-category reveal">
+  <h3 class="skill-category__title">Programming &amp; Core Concepts</h3>
+  <ul class="skills-list">
+    <li>Python</li>
+    <li>C++</li>
+    <li>Object-Oriented Programming (OOP)</li>
+    <li>Data Structures &amp; Algorithms</li>
+    <li>Problem Solving</li>
+  </ul>
+</div>
+
+
+<!-- Database -->
+<div class="skill-category reveal">
+  <h3 class="skill-category__title">Database &amp; Data</h3>
+  <ul class="skills-list">
+    <li>SQL</li>
+    <li>Database Management</li>
+    <li>Data Handling</li>
+    <li>Data Analysis</li>
+  </ul>
+</div>
+
+
+<!-- AI & Machine Learning -->
+<div class="skill-category reveal">
+  <h3 class="skill-category__title">AI &amp; Machine Learning</h3>
+  <ul class="skills-list">
+    <li>Artificial Intelligence</li>
+    <li>Machine Learning Fundamentals</li>
+    <li>Data Analysis</li>
+    <li>Predictive Analysis</li>
+  </ul>
+</div>
+
+
+<!-- Tools & Technologies -->
+<div class="skill-category reveal">
+  <h3 class="skill-category__title">Tools &amp; Technologies</h3>
+  <ul class="skills-list">
+    <li>Git &amp; GitHub</li>
+    <li>Visual Studio Code</li>
+    <li>Linux</li>
+  </ul>
+</div>
+
+
+<!-- Professional Skills -->
+<div class="skill-category reveal">
+  <h3 class="skill-category__title">Professional Skills</h3>
+  <ul class="skills-list">
+    <li>Critical Thinking</li>
+    <li>Communication</li>
+    <li>Teamwork &amp; Collaboration</li>
+    <li>Problem Solving</li>
+    <li>Continuous Learning</li>
+  </ul>
+</div>
+  </div>
+</section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <p class="section__path mono">projects</p>
+    <h2 class="section__title reveal">Selected work</h2>
+
+<div class="projects__grid">
+
+ <!-- Hostelo -->
+<article class="project-card reveal">
+  <div class="project-card__thumb project-card__thumb--1">
+    <img src="Images/Hoste.png" alt="Hosteloo hostel management dashboard screenshot" loading="lazy">
+    <span class="project-card__badge mono">Web App</span>
+  </div>
+
+  <div class="project-card__body">
+    <h3>Hostelo — Hostel Management Platform</h3>
+
+    <p>
+      A web-based hostel management platform designed to simplify hostel
+      operations and provide students with a convenient way to explore,
+      manage, and access hostel-related services.
+    </p>
+
+    <div class="project-card__tags">
+      <span class="tag tag--sm">HTML</span>
+      <span class="tag tag--sm">CSS</span>
+      <span class="tag tag--sm">JavaScript</span>
+      <span class="tag tag--sm">SQL</span>
+    </div>
+
+    <div class="project-card__links">
+      <a href="#" target="_blank" class="project-btn project-btn--live">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+          <path d="M15 3h6v6"/>
+          <path d="M10 14 21 3"/>
+        </svg>
+        Live
+      </a>
+      <a href="#" target="_blank" class="project-btn project-btn--code">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m8 6-6 6 6 6"/>
+          <path d="m16 6 6 6-6 6"/>
+        </svg>
+        Code
+      </a>
+    </div>
+  </div>
+</article>
+
+
+<!-- Online Flight Reservation -->
+<article class="project-card reveal">
+  <div class="project-card__thumb project-card__thumb--2">
+    <img src="images/flight.png" alt="Online flight reservation system" loading="lazy">
+    <span class="project-card__badge mono">Web App</span>
+  </div>
+
+  <div class="project-card__body">
+    <h3>Online Flight Reservation System</h3>
+
+    <p>
+      An online flight reservation system that allows users to search
+      available flights, view flight details, and manage reservations
+      through a simple and user-friendly interface.
+    </p>
+
+    <div class="project-card__tags">
+      <span class="tag tag--sm">HTML</span>
+      <span class="tag tag--sm">CSS</span>
+      <span class="tag tag--sm">JavaScript</span>
+      <span class="tag tag--sm">SQL</span>
+    </div>
+
+    <div class="project-card__links">
+      <a href="#" target="_blank" class="project-btn project-btn--live">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+          <path d="M15 3h6v6"/>
+          <path d="M10 14 21 3"/>
+        </svg>
+        Live
+      </a>
+      <a href="#" target="_blank" class="project-btn project-btn--code">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m8 6-6 6 6 6"/>
+          <path d="m16 6 6 6-6 6"/>
+        </svg>
+        Code
+      </a>
+    </div>
+  </div>
+</article>
+
+
+<!-- Student Analysis System -->
+<article class="project-card reveal">
+  <div class="project-card__thumb project-card__thumb--3">
+    <img src="images/student.png" alt="Student analysis system dashboard screenshot" loading="lazy">
+    <span class="project-card__badge mono">AI / ML</span>
+  </div>
+
+  <div class="project-card__body">
+    <h3>Student Analysis System — AI &amp; ML</h3>
+
+    <p>
+      An AI and Machine Learning-based student analysis system designed
+      to analyse student data, identify performance patterns, and provide
+      meaningful insights to support better academic decision-making.
+    </p>
+
+    <div class="project-card__tags">
+      <span class="tag tag--sm">Python</span>
+      <span class="tag tag--sm">AI</span>
+      <span class="tag tag--sm">Machine Learning</span>
+      <span class="tag tag--sm">Data Analysis</span>
+    </div>
+
+    <div class="project-card__links">
+      <a href="#" target="_blank" class="project-btn project-btn--live">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+          <path d="M15 3h6v6"/>
+          <path d="M10 14 21 3"/>
+        </svg>
+        Demo
+      </a>
+      <a href="#" target="_blank" class="project-btn project-btn--code">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m8 6-6 6 6 6"/>
+          <path d="m16 6 6 6-6 6"/>
+        </svg>
+        Code
+      </a>
+    </div>
+  </div>
+</article>
+</div>
+
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section--alt" id="contact">
+    <p class="section__path mono">contact</p>
+    <h2 class="section__title reveal">Let's build something</h2>
+    <p class="contact__lede reveal">
+      Have a project in mind, or just want to talk shop? My inbox is open.
+    </p>
+
+    <form class="contact__form reveal" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <span class="form-error" id="emailError"></span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        <span class="form-error" id="messageError"></span>
+      </div>
+      <button type="submit" class="btn btn--primary" id="submitBtn">Send message</button>
+      <p class="form-success" id="formSuccess" role="status"></p>
+    </form>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer__top">
+
+    <div class="footer__brand">
+      <a href="#top" class="footer__logo">Usama Saeed</a>
+      <p class="footer__tagline">
+        Web Developer &amp; CS student building clean, reliable interfaces —
+        currently exploring AI &amp; ML.
+      </p>
+    </div>
+
+   <div class="footer__col">
+      <h4 class="footer__heading mono">Navigate</h4>
+      <a href="#about" class="footer__link">About</a>
+      <a href="#skills" class="footer__link">Skills</a>
+      <a href="#projects" class="footer__link">Projects</a>
+      <a href="#contact" class="footer__link">Contact</a>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__heading mono">Connect</h4>
+      <div class="footer__social">
+        <a href="https://github.com/Usama17Saeed" class="social-btn" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.2.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/usama-saeed-6931b3348" class="social-btn" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+        </a>
+        <a href="#" class="social-btn" aria-label="Twitter / X" title="Twitter / X">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.5h3.68l-8.04 9.19L24 22.5h-7.4l-5.8-7.58-6.63 7.58H.47l8.6-9.83L0 1.5h7.59l5.24 6.93L18.9 1.5Zm-1.29 18.83h2.04L6.5 3.56H4.31l13.3 16.77Z"/></svg>
+        </a>
+        <a href="mailto:usamasaeed0322077@gmail.com" class="social-btn" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h18v14H3V5Z" stroke-linejoin="round"/><path d="m3 6 9 7 9-7" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    <p class="mono">© <span id="year"></span> Usama Saeed. All rights reserved.</p>
+    <p class="mono footer__stack">Built with HTML, CSS &amp; JavaScript</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
